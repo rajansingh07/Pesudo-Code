@@ -1,0 +1,1550 @@
+Pseudo code question
+
+
+
+
+
+**PSEUDO CODE**
+
+**---------------------------------------------------------------------------**
+
+AVERAGE
+
+
+
+DECLARE cn: INTEGER
+
+
+
+DECLARE cd: INTEGER
+
+
+
+DECLARE pm: INTEGER
+
+
+
+DECLARE dbms: INTEGER
+
+
+
+DECLARE ml: INTEGER
+
+
+
+READ cn , cd , om dbms , ml
+
+
+
+DECLARE per: REAL
+
+
+
+per (cn+cd+pm+dbms+ml)/5
+
+
+
+ID per>=90
+
+
+
+**---------------------------------------------------------------------------**
+
+DECLARE num : INTEGER
+
+
+
+INTEGER i
+
+
+
+SET i =1
+
+
+
+READ num
+
+
+
+REPEAT
+
+
+
+PRINT num * i
+
+
+
+INCREMENT i
+
+
+
+UNTIL i <= 10
+
+
+
+
+
+WHILE CONDITION LOOP
+
+
+
+sts
+
+
+
+ENDWHILE
+
+
+
+INTEGER x
+
+
+
+SET x:=1
+
+
+
+WHILE x<=10
+
+**---------------------------------------------------------------------------**
+
+DECLARE n : INTEGER
+
+
+
+INTEGER i ,INTEGER SUM
+
+
+
+SUM i =1
+
+
+
+READ N
+
+
+
+FOR i:= 1 TO N
+
+
+
+    sum = sum + i
+
+
+
+ENDFOR
+
+
+
+    PRINT sum
+
+**---------------------------------------------------------------------------**
+
+import java.util.Scanner;
+
+
+
+class SumOfNum{
+
+
+
+public static void main(String[] args){
+
+
+
+int n , sum;
+
+
+
+ n = sc.nextInt();
+
+
+
+ sum = 0;
+
+
+
+ for(int i = 0; i <n;i++){
+
+
+
+    sum = sum +i;
+
+}
+
+
+
+System.out.println(sum);
+
+
+
+
+
+}
+
+
+
+**---------------------------------------------------------------------------**
+
+DECLARE n: INTEGER
+
+
+
+INTEGER i
+
+
+
+INTEGER sum
+
+
+
+SET i = 1
+
+
+
+SET sum = 0
+
+
+
+READ N
+
+
+
+FOR i = 1 TO N LOOP STEP i*i
+
+
+
+sum = sum +1
+
+
+
+ENDFOR
+
+
+
+PRINT sum
+
+**----------------------------------------------------------------------------**
+
+DECLARE n: INTEGER
+
+
+
+INTEGER i
+
+
+
+INTEGER FACT
+
+
+
+Set i = 1 , FACT =1
+
+
+
+FOR i = N TO 1 LOOP STEP -1
+
+
+
+FACT = FACT *1
+
+
+
+ENDFOR
+
+
+
+PRINT FACT
+
+**-----------------------------------------------------------------------------**
+
+import java.util.Scanner;
+
+
+
+class FactOfNum{
+
+
+
+public static void main(String[] args){
+
+
+
+int n , fact;
+
+
+
+ n = sc.nextInt();
+
+
+
+
+
+ for(int i = n; i >=1 ;i--){
+
+
+
+fact = fact*i;
+
+}
+
+
+
+System.out.println(fact);
+
+
+
+
+
+}
+
+
+
+
+
+
+
+**-----------------------------------------------------------------------------**
+
+
+
+**Armstrong number**
+
+
+
+153,370,407,371
+
+
+
+DECLARE n: INTEGER
+
+
+
+DECLARE num: INTEGER
+
+
+
+DECLARE b: INTEGER
+
+
+
+DECLARE a: INTEGER
+
+
+
+set b = 0
+
+
+
+READ num
+
+
+
+num = n
+
+
+
+WHILE num>0
+
+
+
+    a:=num MOD 10
+
+    num:=num/10
+
+    b:= b + a\*a\*a
+
+
+
+ENDWHILE
+
+
+
+IF b=n THEN
+
+
+
+    PRINT "Armstrong"
+
+
+
+ELSE
+
+
+
+    PRINT "Not Armstrong"
+
+
+
+ENDIF
+
+
+
+**-----------------------------------------------------------------------**
+
+
+
+
+
+
+
+**PALINDROME**
+
+
+
+**131,1221**
+
+
+
+DECLARE n: INTEGER
+
+
+
+DECLARE num: INTEGER
+
+
+
+DECLARE b: INTEGER
+
+
+
+DECLARE a: INTEGER
+
+
+
+set b = 0
+
+
+
+READ num
+
+
+
+n:=num
+
+
+
+WHILE num>0
+
+
+
+    a:=num MOD 10
+
+ 
+
+    num:=num/10
+
+
+
+    b:= b\*10 + a
+
+
+
+ENDWHILE
+
+
+
+IF b==num THEN
+
+
+
+    PRINT "PALINDROME"
+
+
+
+ELSE
+
+
+
+    PRINT "NOT PALINDROME"
+
+
+
+ENDIF
+
+
+
+**-------------------------------------------------------------------------**
+
+
+
+**JUMP**
+
+
+
+BREAK
+
+
+
+CONTINUE
+
+
+
+DECLARE i : INTEGER
+
+
+
+FOR i:=1 TO 10
+
+
+
+    IF i==5 THEN
+
+
+
+   BREAK
+
+
+
+   ENDIF
+
+
+
+   PRINT i
+
+
+
+ENDFOR
+
+
+
+OUTPUT 0 1 2 3 4
+
+
+
+**------------------------------------------------------------------------**
+
+
+
+DECLARE i : INTEGER
+
+
+
+FOR i:=1 TO 10
+
+
+
+    IF i==5 THEN
+
+
+
+    CONTINUE
+
+
+
+    ENDIF
+
+
+
+    PRINT i
+
+
+
+ENDFOR
+
+
+
+OUTPUT 0 1 2 3 4 6 7 8 9 10
+
+
+
+**------------------------------------------------------------------------**
+
+
+
+**PRIME**
+
+
+
+DECLARE n: INTEGER
+
+
+
+READ n
+
+
+
+FOR i:=2 TO N-1
+
+
+
+    IF N MOD i == 0 THEN
+
+
+
+        PRINT "NOT PRIME"
+
+
+
+        BREAK
+
+
+
+    ENDIF
+
+
+
+    PRINT i
+
+
+
+ENDFOR
+
+
+
+IF n==i THEN
+
+
+
+   PRINT "PRIME"
+
+
+
+END IF
+
+**---------------------------------------------------------------------------**
+
+import java.util.Scanner;
+
+
+
+class PrimeNum{
+
+
+
+public static void main(String args[]){
+
+
+
+Scanner sc = new Scanner(System.in);
+
+
+
+int num = sc.nextInt();
+
+
+
+for(int i = 2;i<num-1;i++){
+
+
+
+if(num % i == 0){
+
+
+
+System.out.println("Not Prime");}
+
+
+
+System.out.println(i);
+
+
+
+}
+
+
+
+if(num == i){
+
+
+
+System.out.println("Prime");}
+
+
+
+}
+
+
+
+}
+
+
+
+**---------------------------------------------------------------------------**
+
+
+
+**FIBONACCI SERIES**
+
+
+
+0 1 1 2 3 5 8 13 21......................
+
+
+
+DECLARE n: INTEGER
+
+
+
+DECLARE prev: INTEGER
+
+
+
+DECLARE next: INTEGER
+
+
+
+DECLARE sum: INTEGER
+
+
+
+SET prev = 0
+
+
+
+SET next = 1
+
+
+
+SET sum  = 0
+
+
+
+PRINT prev
+
+
+
+PRINT next
+
+
+
+WHILE sum <=n
+
+
+
+    sum = prev + next
+
+
+
+    PRINT sum
+
+
+
+    PRINT next
+
+
+
+    prev = next
+
+
+
+    next = sum
+
+
+
+ENDWHILE
+
+
+
+**---------------------------------------------------------------------------**
+
+
+
+//BOOTSTRAP
+
+
+
+**---------------------------------------------------------------------------**
+
+
+
+TO REVERSE A NUMBER
+
+
+
+DECLARE n : INTEGER
+
+
+
+DECLARE b : INTEGER
+
+
+
+DECLARE a : INTEGER
+
+
+
+SET b:= 0
+
+
+
+READ n
+
+
+
+WHILE n>0
+
+
+
+    a:=n MOD 10
+
+
+
+    n:=n/10
+
+
+
+    b:=b*10+a
+
+
+
+ENDWHILE
+
+
+
+PRINT b
+
+**--------------------------------------------------------------------------**
+
+import java.util.Scanner;
+
+
+
+class ReverseNum{
+
+
+
+public static void main(String[] args){
+
+
+
+Scanner sc = new Scanner(System.in);
+
+
+
+int n , b=0 , a;
+
+
+
+n = sc.nextInt();
+
+
+
+while(n>0){
+
+
+
+    a = n%10;
+
+
+
+    n = n/10;
+
+
+
+    b = b*10+a;
+
+
+
+    }
+
+System.out.println(b);
+
+
+
+}}
+
+**--------------------------------------------------------------------------**
+
+TO ADD DIGITS OF A NUMBER
+
+
+
+DECLARE n : INTEGER
+
+
+
+DECLARE a : INTEGER
+
+
+
+DECLARE sum : INTEGER
+
+
+
+SET sum:= 0
+
+
+
+READ n
+
+
+
+WHILE n>0
+
+
+
+    a:=n MOD 10
+
+
+
+    n:=n/10
+
+
+
+    sum:=sum + a
+
+
+
+ENDWHILE
+
+
+
+PRINT sum
+
+**--------------------------------------------------------------------------**
+
+import java.util.Scanner;
+
+
+
+class AddDigits{
+
+
+
+public static void main(String[] args){
+
+
+
+Scanner sc = new Scanner(System.in);
+
+
+
+int n , sum = 0 , a=0;
+
+
+
+n = sc.nextInt();
+
+
+
+while(n>0){
+
+
+
+    a = n%10
+
+
+
+    n = n/10
+
+
+
+    sum = sum + a
+
+
+
+    }
+
+System.out.println(b);
+
+
+
+
+
+}}
+
+
+
+**--------------------------------------------------------------------------**
+
+SEARCH
+
+---
+
+Enter a digit and a number and find weather the digits is present in the given number or not
+
+
+
+DECLARE b : INTEGER
+
+
+
+DECLARE a : INTEGER
+
+
+
+DECLARE d : INTEGER
+
+
+
+DECLARE found : INTEGER
+
+
+
+found := FALSE
+
+
+
+READ n
+
+
+
+READ d
+
+
+
+WHILE n>0
+
+
+
+    a:=n MOD 10
+
+
+
+    n:=n/10
+
+
+
+    IF a ==d THEN
+
+
+
+         FOUND:=TRUE
+
+
+
+         BREAK
+
+
+
+    ENDIF
+
+
+
+ENDWHILE
+
+
+
+IF FOUND == TRUE THEN
+
+
+
+      PRINT "SEARCH SUCCESSFUL"
+
+
+
+ELSE
+
+
+
+      PRINT "SEARCH UNSUCCESSFUL"
+
+
+
+ENDIF
+
+**-------------------------------------------------------------------------------------**
+
+COUNT FREQUENCY OF A DIGIT in a number
+
+
+
+DECLARE d : INTEGER
+
+
+
+DECLARE num : INTEGER
+
+
+
+DECLARE a : INTEGER
+
+
+
+DECLARE count : INTEGER
+
+
+
+SET count:=0
+
+
+
+READ num
+
+
+
+READ d
+
+
+
+WHILE n>0
+
+
+
+    a:=num MOD 10
+
+
+
+    n:=num/10
+
+
+
+    IF a ==d THEN
+
+
+
+    INCREMENT count
+
+ 
+
+    ENDIF
+
+
+
+ENDWHILE
+
+
+
+PRINT count
+
+**-------------------------------------------------------------------------------------**
+
+import java.util.Scanner;
+
+
+
+class FrequencyOfNum{
+
+
+
+public static void main(String[] args){
+
+
+
+Scanner sc = new Scanner(System.in);
+
+
+
+int n , count=0 , a ,d;
+
+
+
+n = sc.nextInt();
+
+
+
+while(n>0){
+
+
+
+    a = n%10;
+
+
+
+    n = n/10;
+
+
+
+    if(a==d){
+
+count++
+
+}
+
+    }
+
+System.out.println(count);
+
+
+
+}}
+
+
+
+
+
+
+
+**--------------------------------------------------------------------------------------**
+
+import java.util.Scanner;
+
+
+
+class FrequencyOfElement{}
+
+**--------------------------------------------------------------------------------------**
+
+
+
+INTEGER A,B,C;
+
+
+
+SET A , B , C;
+
+
+
+FOR EACH a FROM 2 TO 4 LOOP
+
+
+
+     PRINT C
+
+
+
+     B:= B-1
+
+
+
+     A:= C-B
+
+
+
+NEXTFOR
+
+**----------------------------------------------------------------------------------------**
+
+
+
+int a , b , c;
+
+
+
+   b=4;
+
+
+
+   c=5;
+
+
+
+   for(a = 2;a<=4;a++){
+
+
+
+   System.out.println(c+ "");
+
+
+
+            b-=1;
+
+
+
+            c+=b;}
+
+
+
+// OUTPUT 5 8 10
+
+**---------------------------------------------------------------------------------------**
+
+
+
+//AI BASICS
+
+
+
+//MATHEMATICS FOR AI
+
+
+
+//MACHINE LEARNING
+
+
+
+//DEEP LEARNING
+
+
+
+//GENERATIVE AI
+
+
+
+//AGENTIC AI
+
+
+
+//ROBOTICS
+
+
+
+**---------------------------------------------------------------------------------------**
+
+
+
+
+
+
+
+INTEGER A , B , C
+
+
+
+SET B:=0;C:=0
+
+
+
+FOR EACH a FROM 1 TO 5 LOOP
+
+
+
+PRINT C
+
+
+
+B:=B+1
+
+
+
+C:C+B
+
+
+
+NEXT a
+
+---
+
+INTEGER VALUE , N
+
+
+
+SET VALUE :=32 , N =1
+
+
+
+WHILE VALUE GREATER THAN OR EQUAL TO N LOOP
+
+
+
+VALUE <- VALUE>>1
+
+
+
+ENDLOOP
+
+
+
+PRINT VALUE
+
+---
+
+int val , n;
+
+
+
+        val = 32 ; n=1;
+
+
+
+        while(val>=n){
+
+
+
+            val=val>>1;
+
+
+
+        }
+
+
+
+        System.out.println(val);
+
+---
+
+INTEGER X , Y
+
+SET X :=4 , Y :=8
+
+DO
+
+  PRINT X
+
+X :=X+Y+1
+
+WHILE X<15 LOOP
+
+END DOWHILE
+
+
+
+
+
+---
+
+INTEGER A , B , C
+
+
+
+SET C = 12 , B = 4
+
+
+
+A:= C/B
+
+
+
+C:= B>>A
+
+
+
+PRINT C
+
+
+
+A)2 B)0 C)6 D)4
+
+---
+
+INTEGER P , Q , R ,S
+
+SET P =4 , Q :=2 , R:=1
+
+S:=(P AND Q) OR (R+1)
+
+PRINT S
+
+---
+
+INTEGER A , B , C , D;
+
+
+
+SET B:=10,C:=11
+
+
+
+A:=B-C
+
+
+
+FOR EACH C FROM 2 TO a LOOP
+
+
+
+B:= B+C+10
+
+
+
+B:= B/2
+
+
+
+NEXT C
+
+C:=A+B+C
+
+PRINT A , B , C
+
+---
+
+int a , b , c, d
+
+b =10;c=11;
+
+a = b-c
+
+for(int c = 2; c<a;c++){
+
+b=b+c+10;
+
+b:=b/2;
+
+
+
+c := a+b+c
+
+}
+
+---
+
+declare p : INTEGER
+
+declare q : INTEGER
+
+declare r : INTEGER
+
+SET Q:=30,P:=10,R:=20
+
+IF(R>(R+P))
+
+     Q:=1
+
+ELSE
+
+    P:=P-2
+
+    R:=R-2
+
+ENDIF
+
+IF(R>(Q+P) || 1) THEN
+
+Q = (0^5)
+
+ELSE
+
+P = P + 2
+
+Q
+
+---
+
+INTEGER P , Q , R
+
+SET P = 6,Q=4,T=4
+
+R=(R+P)+Q
+
+if((q+p)<(10-q))
+
+r=12+q
+
+p=r+r
+
+q=(q+4)+r
+
+endif
+
+print p+q+r
+
+a)30 b)35 c)24
+
+
+
+---
+
+INTEGER P,Q,R
+
+SET P=4,Q=6,R=5
+
+Q=(R^P)&Q
+
+if((6+p)&(7^r)>(q^r))
+
+p=p+q
+
+endif
+
+print p+q+r
+
+a)9 b)20 c)2 d)15
+
+            
+
+
+
+
+
+Java array code sum of an array
+
+class Solution{
+
+public int Arr(int n){
+
+Int sum =0; 
+
+for(int i = 0; i < n; i++){
+
+sum += i; 
+
+}
+
+return  sum;
+
+}
+
+}
+
